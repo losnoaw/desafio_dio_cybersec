@@ -27,14 +27,8 @@ nmap -sV -p 21,22,80,445,139 192.168.56.101
 .
 Identificação das portas abertas .
 
-PORT    STATE SERVICE     VERSION
-21/tcp  open  ftp         vsftpd 2.3.4
-22/tcp  open  ssh         OpenSSH 4.7p1 Debian 8ubuntu1 (protocol 2.0)
-80/tcp  open  http        Apache httpd 2.2.8 ((Ubuntu) DAV/2)
-139/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
-445/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
-MAC Address: 08:00:27:EF:73:FF (PCS Systemtechnik/Oracle VirtualBox virtual NIC)
-Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+![Poras abertas](https://github.com/user-attachments/assets/c44bc1d6-f74a-4df5-a559-7d3e07c73503)
+
 
 
 ![Passo 1](https://github.com/user-attachments/assets/2187767b-50ae-424d-9516-26cdcc0aa342)
